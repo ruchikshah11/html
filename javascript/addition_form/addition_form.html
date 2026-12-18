@@ -1,0 +1,35 @@
+
+<html>
+<head>
+<script language="javascript">
+function display()
+{
+var a,b,c;
+
+//a=parseInt("f1.n1.value");
+//b=parseInt("f1.n2.value");
+
+a=parseInt(document.getElementById("n1").value);
+b=parseInt(document.getElementById("n2").value);
+
+
+c=a+b;
+
+document.write("A=>"+a+"<br>");
+document.write("B=>"+b+"<br>");
+document.write("C=>"+c+"<br>");
+}
+</script>
+</head>
+<body>
+<center>
+<form name="f1">
+<b>ADDITION</b><br>
+Enter No1 <input type="text" name="n1" id="n1"  />
+<br>
+Enter No2 <input type="text" name="n2" id="n2" />
+<br>
+<input type="button" value="click" onclick="display()"/>
+</center>
+</body>
+</html>

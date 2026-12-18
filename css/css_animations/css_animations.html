@@ -1,0 +1,27 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Transitions and Keyframe Animations</title>
+  <style>
+    .btn {
+      background: #2563eb; color: #fff; padding: 12px 24px; border: none;
+      transition: transform 0.3s ease, background 0.3s ease;
+    }
+    .btn:hover { background: #1d4ed8; transform: scale(1.1); }
+    .pulse {
+      margin-top: 24px; width: 80px; height: 80px; background: #16a34a; border-radius: 50%;
+      animation: pulseAnim 1.5s infinite alternate;
+    }
+    @keyframes pulseAnim {
+      from { transform: scale(1); opacity: 1; }
+      to { transform: scale(1.25); opacity: 0.6; }
+    }
+  </style>
+</head>
+<body>
+  <h2>CSS Transition &amp; @keyframes</h2>
+  <button class="btn">Hover to Scale</button>
+  <div class="pulse"></div>
+</body>
+</html>

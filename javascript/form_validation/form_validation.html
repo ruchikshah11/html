@@ -1,0 +1,49 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JS Form Validation</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 360px; margin: 20px auto; }
+    .msg { margin-top: 10px; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <form onsubmit="return validateForm()">
+    <h3>Sign-Up Validation</h3>
+    <input id="uname" type="text" placeholder="Username"><br><br>
+    <input id="email" type="text" placeholder="Email"><br><br>
+    <input id="pass" type="password" placeholder="Password (min 6 chars)"><br><br>
+    <button type="submit">Validate</button>
+    <div id="msg" class="msg"></div>
+  </form>
+
+  <script>
+    function validateForm() {
+      var u = document.getElementById("uname").value.trim();
+      var e = document.getElementById("email").value.trim();
+      var p = document.getElementById("pass").value;
+      var msg = document.getElementById("msg");
+
+      if (u === "") {
+        msg.style.color = "red";
+        msg.textContent = "Username is required.";
+        return false;
+      }
+      if (e.indexOf("@") === -1 || e.indexOf(".") === -1) {
+        msg.style.color = "red";
+        msg.textContent = "Enter a valid email address.";
+        return false;
+      }
+      if (p.length < 6) {
+        msg.style.color = "red";
+        msg.textContent = "Password must be at least 6 characters.";
+        return false;
+      }
+      msg.style.color = "green";
+      msg.textContent = "Form is valid!";
+      return false;
+    }
+  </script>
+</body>
+</html>

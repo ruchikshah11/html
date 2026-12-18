@@ -1,0 +1,27 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Pseudo-Classes and Pseudo-Elements</title>
+  <style>
+    body { font-family: Arial, sans-serif; }
+    button:hover { background: #2563eb; color: #fff; }
+    input:focus { outline: 2px solid #16a34a; background: #f0fdf4; }
+    li:first-child { font-weight: bold; color: #dc2626; }
+    li:nth-child(even) { background: #f1f5f9; }
+    p::before { content: "Note: "; font-weight: bold; color: #2563eb; }
+  </style>
+</head>
+<body>
+  <h2>CSS Pseudo-Classes &amp; Pseudo-Elements</h2>
+  <button>Hover Over Me (:hover)</button>
+  <input type="text" placeholder="Click to focus (:focus)">
+  <ul>
+    <li>First item (:first-child)</li>
+    <li>Second item (:nth-child(even))</li>
+    <li>Third item</li>
+    <li>Fourth item (:nth-child(even))</li>
+  </ul>
+  <p>This prefix was added using ::before.</p>
+</body>
+</html>

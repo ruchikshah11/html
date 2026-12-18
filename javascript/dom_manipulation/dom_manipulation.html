@@ -1,0 +1,28 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JS DOM Manipulation</title>
+</head>
+<body>
+  <h2 id="heading">Original Heading</h2>
+  <button id="toggleBtn">Change Text &amp; Style</button>
+
+  <script>
+    var btn = document.getElementById("toggleBtn");
+    var heading = document.getElementById("heading");
+    var changed = false;
+
+    btn.addEventListener("click", function () {
+      changed = !changed;
+      if (changed) {
+        heading.textContent = "Updated via DOM!";
+        heading.style.color = "#2563eb";
+      } else {
+        heading.textContent = "Original Heading";
+        heading.style.color = "#000000";
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Navigation Bar</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; }
+    nav { background: #0f172a; display: flex; }
+    nav a {
+      color: #f8fafc; text-decoration: none; padding: 14px 20px; display: block;
+    }
+    nav a:hover { background: #334155; }
+    nav a.active { background: #2563eb; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a class="active" href="#home">Home</a>
+    <a href="#courses">Courses</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <p style="padding: 16px;">Horizontal Flexbox Navigation Bar with active and hover states.</p>
+</body>
+</html>

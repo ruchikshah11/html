@@ -1,0 +1,26 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JS Conditionals and Loops</title>
+</head>
+<body>
+  <h2>Multiplication Table &amp; Even/Odd Check</h2>
+  <input id="num" type="number" value="5">
+  <button onclick="generate()">Generate</button>
+  <pre id="output"></pre>
+
+  <script>
+    function generate() {
+      var n = parseInt(document.getElementById("num").value, 10);
+      var parity = (n % 2 === 0) ? "Even" : "Odd";
+      var out = n + " is " + parity + "\n\n";
+      for (var i = 1; i <= 5; i++) {
+        out += n + " x " + i + " = " + (n * i) + "\n";
+      }
+      document.getElementById("output").textContent = out;
+    }
+    generate();
+  </script>
+</body>
+</html>

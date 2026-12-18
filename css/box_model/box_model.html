@@ -1,0 +1,25 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Box Model</title>
+  <style>
+    .outer { background: #fde68a; padding: 20px; width: 320px; }
+    .box {
+      box-sizing: border-box;
+      width: 100%;
+      padding: 20px;
+      border: 6px solid #2563eb;
+      margin: 10px 0;
+      background: #dbeafe;
+      font-family: Arial, sans-serif;
+    }
+  </style>
+</head>
+<body>
+  <h2>CSS Box Model (Margin, Border, Padding, Content)</h2>
+  <div class="outer">
+    <div class="box">Content (with 20px padding, 6px solid blue border, 10px margin)</div>
+  </div>
+</body>
+</html>

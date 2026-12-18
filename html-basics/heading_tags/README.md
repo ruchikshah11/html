@@ -1,0 +1,19 @@
+﻿# Heading Tags (`<h1>` to `<h6>`)
+
+Displays all six HTML heading levels from largest (`<h1>`) to smallest (`<h6>`) on a cyan background.
+
+## File
+
+- [heading_tags.html](./heading_tags.html)
+
+## Sample Output
+
+```text
+Tab Title: Heading tag | Background: Cyan
+[H1] This Is My Heading...
+[H2] This Is My Heading...
+[H3] This Is My Heading...
+[H4] This Is My Heading...
+[H5] This Is My Heading...
+[H6] This Is My Heading...
+```

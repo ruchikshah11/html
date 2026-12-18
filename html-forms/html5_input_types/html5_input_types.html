@@ -1,0 +1,27 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML5 Form Input Types</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 480px; margin: 20px auto; }
+    label { display: block; margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <form>
+    <fieldset>
+      <legend>Student Registration (HTML5 Inputs)</legend>
+      <label>Full Name: <input type="text" required placeholder="Enter name"></label>
+      <label>Email: <input type="email" required placeholder="name@example.com"></label>
+      <label>Age: <input type="number" min="15" max="80" value="20"></label>
+      <label>Birth Date: <input type="date"></label>
+      <label>Skill Level: <input type="range" min="1" max="10" value="7"></label>
+      <label>Favorite Color: <input type="color" value="#2563eb"></label>
+      <label><input type="checkbox" checked> Subscribe to updates</label>
+      <label>Bio:<br><textarea rows="3" cols="40" placeholder="Short bio..."></textarea></label>
+      <br><button type="submit">Register</button>
+    </fieldset>
+  </form>
+</body>
+</html>

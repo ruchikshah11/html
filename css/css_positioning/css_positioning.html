@@ -1,0 +1,22 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Positioning</title>
+  <style>
+    body { font-family: Arial, sans-serif; height: 900px; }
+    .sticky-header { position: sticky; top: 0; background: #1e293b; color: #fff; padding: 10px; }
+    .relative-parent { position: relative; height: 140px; background: #e2e8f0; margin-top: 20px; padding: 10px; }
+    .absolute-child { position: absolute; right: 16px; bottom: 16px; background: #dc2626; color: #fff; padding: 8px 12px; }
+    .fixed-badge { position: fixed; right: 16px; bottom: 16px; background: #2563eb; color: #fff; padding: 8px 12px; }
+  </style>
+</head>
+<body>
+  <div class="sticky-header">Sticky Header (position: sticky)</div>
+  <div class="relative-parent">
+    Relative Parent (position: relative)
+    <div class="absolute-child">Absolute Child</div>
+  </div>
+  <div class="fixed-badge">Fixed Badge</div>
+</body>
+</html>

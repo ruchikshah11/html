@@ -1,0 +1,26 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JS Arrays and Objects</title>
+</head>
+<body>
+  <h2>Student Records (Array of Objects)</h2>
+  <ul id="studentList"></ul>
+
+  <script>
+    var students = [
+      { name: "Aarav", course: "BCA", marks: 88 },
+      { name: "Diya", course: "BCA", marks: 94 },
+      { name: "Rohan", course: "BCA", marks: 81 }
+    ];
+
+    var ul = document.getElementById("studentList");
+    for (var i = 0; i < students.length; i++) {
+      var li = document.createElement("li");
+      li.textContent = students[i].name + " (" + students[i].course + ") - Marks: " + students[i].marks;
+      ul.appendChild(li);
+    }
+  </script>
+</body>
+</html>
